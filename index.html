@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="shortcut icon" href="assets/foto-perfil.jpg" type="image/x-icon">
 </head>
 <body>
   <!-- HEADER: degradado negro más intenso arriba y más transparente abajo -->
@@ -42,15 +43,9 @@
   </header>
 
   <main>
-    <!-- HERO: el video ocupa todo el ancho de la ventana -->
+   <!-- HERO: el GIF ocupa todo el ancho de la ventana -->
     <section class="hero" id="inicio" aria-label="Presentación">
-      <video class="hero-video" autoplay muted loop playsinline poster="assets/gift-guitarra-poster.jpg">
-        <!-- Cambia esta ruta si el nombre o la extensión final del video son diferentes. -->
-        <source src="assets/gift-guitarra.mp4" type="video/mp4">
-        <!-- Si tu archivo final es WebM, puedes añadir:
-        <source src="assets/gift-guitarra.webm" type="video/webm">
-        -->
-      </video>
+      <img class="hero-video" src="assets/gift-guitarra-poster.gif" alt="Gif de paisaje (rural/urbano) de guitarra">
       <div class="hero-overlay"></div>
       <div class="hero-content container">
         <p class="eyebrow"><span></span> PORTAFOLIO PERSONAL <span></span></p>
@@ -74,7 +69,7 @@
           <div class="about-panel glass-panel row align-items-center g-4 g-lg-5">
             <div class="col-md-5 text-center">
               <div class="profile-frame">
-                <img src="assets/imagen-perfil.jpg" alt="Fotografía de Andres Felipe Ordoñez Gonzalez"
+                <img src="assets/foto-perfil.jpg" alt="Fotografía de Andres Felipe Ordoñez Gonzalez"
                      class="profile-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
                 <div class="profile-placeholder" aria-hidden="true"><i class="bi bi-person"></i></div>
               </div>
@@ -239,8 +234,7 @@
               <div class="carousel-item active">
                 <article class="project-card glass-panel">
                   <div class="project-art">
-                    <div class="project-art-glow"></div>
-                    <span>B</span>
+                    <img src="assets/imgen-boronvino.jpg" alt="">
                   </div>
                   <div class="project-content">
                     <p class="card-overline">PROYECTO DESTACADO</p>
@@ -250,7 +244,7 @@
                       <span>Desarrollo web</span><span>Full Stack</span>
                     </div>
                     <!-- Añade aquí el enlace real del repositorio o demo cuando esté disponible. -->
-                    <a class="project-link" href="#" aria-label="Enlace del proyecto Borovino" title="Añade aquí el enlace del proyecto">
+                    <a class="project-link" href="https://boronvino.netlify.app/" aria-label="Enlace del proyecto Borovino" title="Añade aquí el enlace del proyecto">
                       Ver proyecto <i class="bi bi-arrow-up-right"></i>
                     </a>
                   </div>
