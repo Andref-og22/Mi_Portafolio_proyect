@@ -1,0 +1,1 @@
+Coloca aquí imagen-perfil.jpg y gift-guitarra.mp4 (o actualiza las rutas en index.html).
